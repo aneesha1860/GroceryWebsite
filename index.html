@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page - Grocery Website</title>
+    <link rel="stylesheet" href="grocery.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header class="title-container">
+        <img src="grocery_images/logo.png" alt="Logo" class="logo">
+
+        <div class="search-box" id="myInput">
+            <input type="text"  id="inputvalue" placeholder="Search product Category">
+            <a href=""><button><i class="fa fa-search"></i></button></a>
+        </div>
+
+        <button id="openModalBtn" class="register-btn">Register</button>
+    </header>
+
+    <div class="register hidden" id="registerModal">
+        <div class="modal" id="modalBox1">
+            <button class="close-btn" id="closeModalBtn">&times;</button>
+            <h2 id="modalTitle">Register Free !</h2>
+
+            <form id="loginForm">
+                <input type="email" placeholder="Enter your e-mail" required />
+                <input type="password" placeholder="Password" required />
+
+                <div style="display:flex; align-items:center; margin-bottom: 1rem;">
+                    <a><button type="submit" class="login-btn">Login</button></a>
+                    <span class="password-reset">Forget your password?</span>
+                </div>
+            </form>
+
+            <div class="sign-up-section">Sign Up Using</div>
+
+            <div class="social-icons1">
+                <a href="#"><i class="fa-brands fa-google"></i></a>
+                <a href="#"><i class="fab fa-facebook facebook-icon"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-square-twitter"></i></a>
+            </div>
+
+            <div class="create-account">
+                Don't have an account? <a href="javascript:void(0)" id="signupmodal">Create New Account</a>
+            </div> 
+        </div>
+
+        <p id="loginMsg" class="hidden">Login Successfully</p>
+
+        <img src="grocery_images/register.jpg" alt="Image">
+    </div>
+
+    <div class="register hidden" id="signupModal">
+        <img src="grocery_images/signup.png" alt="Image" class="signimage">
+
+        <div class="modal" id="modalBox">
+            <button class="close-btn" id="closeSignupBtn">&times;</button>
+            <h2>Sign Up</h2>
+
+            <form id="signupForm">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <a><button type="submit" class="login-btn">Sign Up</button></a>
+            </form>
+
+            <div class="create-account">
+                Already have an account? <a href="javascript:void(0)" id="showLogin">Log in</a>
+            </div>
+        </div>
+
+        <p id="successMsg" class="hidden">Signup Successfully</p>
+    </div>
+
+
+    <nav class="menu">
+        <a href="home.html">Home</a>
+        <a href="shopping.html">Shopping</a>
+        <a href="categories.html">Categories</a>
+        <a href="blogs.html">Blogs</a>
+        <a href="contactus.html">Contact us</a>
+        <a href="aboutus.html">About us</a>
+    </nav>
+
+    <main>
+        <section class="hero-section">
+            <h2>Explore Fresh & Healthy</h2>
+            <h3>Convenience and Trust your way</h3>
+            <p>Your trusted online grocery store for quick, easy, and reliable shopping—freshness delivered within hours.</p>
+            <button class="shop-now">Shop Now <i class="fa-solid fa-arrow-right-long"></i></button>
+            <button class="enquiry-btn">Enquiry Furniture</button>
+        </section>
+
+        <div class="user">
+            <div class="user-image">
+                <img src="grocery_images/user-image.png" alt="user-image">
+                <div class="plus">+</div>
+            </div>
+            <div class="ratings">
+                <p>4.9k Ratings+</p>
+                <small>Trusted by 50k customers</small>
+            </div>
+        </div>
+
+        <section class="choose-section">
+            <h2>Why Choose Us!</h2>
+            <section class="why-choose">
+                <div class="choose-card">
+                    <img src="grocery_images/choose1.png" alt="">
+                    <p>Fresh & Handpicked</p>
+                </div>
+
+                <div class="choose-card">
+                    <img src="grocery_images/choose2.png" alt="">
+                    <p>Fast & Reliable Delivery</p>
+                </div>
+
+                <div class="choose-card">
+                    <img src="grocery_images/choose3.png" alt="">
+                    <p>Affordable Prices</p>
+                </div>
+
+                <div class="choose-card">
+                    <img src="grocery_images/choose4.png" alt="">
+                    <p>Wide Variety</p>
+                </div>
+
+                <div class="choose-card">
+                    <img src="grocery_images/choose5.png" alt="">
+                    <p>Quality & Trust</p>
+                </div>
+            </section>
+        </section>
+
+        <section class="categories-section">
+            <h2>Categories</h2>
+            <section class="categories-container">
+                <div class="categories-card">
+                    <img src="grocery_images/category1.png" alt="">
+                    <p>Vegetables</p>
+                </div>
+
+                <div class="categories-card">
+                    <img src="grocery_images/category2.png" alt="">
+                    <p>Fresh fruits</p>
+                </div>
+
+                <div class="categories-card">
+                    <img src="grocery_images/category3.png" alt="">
+                    <p>Milk&egg</p>
+                </div>
+
+                <div class="categories-card">
+                    <img src="grocery_images/category4.png" alt="">
+                    <p>Dry fruits</p>
+                </div>
+
+                <div class="categories-card">
+                    <img src="grocery_images/category5.png" alt="">
+                    <p>House hold</p>
+                </div>
+            </section>
+        </section>
+
+        <h2 class="deals-title">Deals flat 25% off</h2>
+        <section class="shop-container">
+            <div class="shop-card">
+                <img src="grocery_images/shop1.png" alt="">
+                <p>Fresh Vegetables have 25% OFF</p>
+                <a href="categories.html" class="shop-btn">Shop now</a>
+            </div>
+
+            <div class="shop-card">
+                <img src="grocery_images/shop2.png" alt="">
+                <p>Fresh fruits  have 25% OFF</p>
+                <a href="categories.html" class="shop-btn">Shop now</a>
+            </div>
+
+            <div class="shop-card">
+                <img src="grocery_images/shop3.png" alt="">
+                <p>Oil Products have 25% OFF</p>
+                <a href="categories.html" class="shop-btn">Shop now</a>
+            </div>
+
+            <div class="shop-card">
+                <img src="grocery_images/shop4.png" alt="">
+                <p>Milk Products have 25% OFF</p>
+                <a href="categories.html" class="shop-btn">Shop now</a>
+            </div>
+        </section>
+
+        <section class="featured-section">
+            <h2>Featured Products</h2>
+            <div class="featured-container">
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="discount">20%<br>off</span>
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <img src="grocery_images/product1.png" alt="Strawberry">
+                    </div>
+
+                    <div class="product-info">
+                        <p class="category">Fruits</p>
+
+                        <div class="rating">
+                            ⭐ <span>4.5</span>
+                        </div>
+
+                        <h3>Fresh Strawberry</h3>
+                        <p class="weight">500g</p>
+
+                        <div class="bottom">
+                            <p class="price">$56</p>
+
+                            <button class="add-btn">
+                                Add <i class="fa-solid fa-cart-shopping"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="discount">20%<br>off</span>
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <img src="grocery_images/product2.png" alt="Strawberry">
+                    </div>
+
+                    <div class="product-info">
+                        <p class="category">Vegetables</p>
+
+                        <div class="rating">
+                            ⭐ <span>4.5</span>
+                        </div>
+
+                        <h3>Fresh Combo</h3>
+                        <p class="weight">500g</p>
+
+                        <div class="bottom">
+                            <p class="price">$56</p>
+
+                            <button class="add-btn">
+                                Add <i class="fa-solid fa-cart-shopping"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="discount">20%<br>off</span>
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                        <img src="grocery_images/product3.png" alt="Strawberry">
+                    </div>
+
+                    <div class="product-info">
+                        <p class="category">Fruits</p>
+
+                        <div class="rating">
+                            ⭐ <span>4.5</span>
+                        </div>
+
+                        <h3>Fresh lemon</h3>
+                        <p class="weight">500g</p>
+
+                        <div class="bottom">
+                            <p class="price">$56</p>
+
+                            <button class="add-btn">
+                                Add <i class="fa-solid fa-cart-shopping"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-question">
+            <details>
+                <summary>1.) Do you offer free delivery?<i class="fa-solid fa-angle-down"></i></summary>
+                <p>Yes, we offer free standard delivery on all orders above ₹5,000. Express and scheduled delivery options are also available at checkout.</p>
+            </details>
+
+            <details>
+                <summary>2.) How long will it take to receive my order?<i class="fa-solid fa-angle-down"></i></summary>
+                <p>Delivery times vary based on your location and the product availability. Most orders are delivered within 5-10 business days. Custom-made items 
+                    may take longer.</p>
+            </details>
+
+            <details>
+                <summary>3.) Can I return or exchange grocery after purchase?<i class="fa-solid fa-angle-down"></i></summary>
+                <p>Yes, you can return eligible items within 7 days of delivery. Items must be unused and in original condition. Please check our Return Policy for details.</p>
+            </details>
+
+            <details>
+                <summary>4.) How can I contact customer support?<i class="fa-solid fa-angle-down"></i></summary>
+                <p>You can reach us via live chat, email at support@furnishop.com, or call our helpline at 1800-123-4567 (Mon–Sat, 10 AM – 6 PM).</p>
+            </details>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <img src="grocery_images/footer.png" class="footer-image">
+
+            <div class="logo1">
+                <img src="grocery_images/logo.png" alt="Logo" class="logo">
+                <h3>Follow Us On:</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook facebook-icon"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <ul>
+                    <li>Company</li>
+                    <li>About us</li>
+                    <li>Blog</li>
+                    <li>Contact us</li>
+                    <li>Career</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <ul>
+                    <li>Customer Service</li>
+                    <li>My Account</li>
+                    <li>Track your order</li>
+                    <li>Return</li>
+                    <li>FAQ</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <ul>
+                    <li>Our information</li>
+                    <li>Privacy</li>
+                    <li>User terms&Conditions</li>
+                    <li>Return Policy</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <ul>
+                    <li>Contact info</li>
+                    <li>123-456-789</li>
+                    <li>example@gmail.com</li>
+                    <li>72,north street</li>
+                    <li>Mumbai-001</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-container2">
+            <div class="footer-section1">
+                <p class="copyrights">&copy; 2025 My market. All rights reserved.</p>
+                <p class="terms">Terms & Conditions | Privacy Policy</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const input = document.getElementById('myInput');
+        const inp = document.getElementById("inputvalue")
+
+        input.addEventListener('click', function() {
+            inp.value = "Groceries";
+        });
+
+        const details = document.querySelectorAll("details");
+
+        details.forEach(item => {
+            const icon = item.querySelector("i");
+
+            item.addEventListener("toggle", () => {
+                if (item.open) {
+                    icon.classList.remove("fa-angle-down");
+                    icon.classList.add("fa-angle-up");
+                } else {
+                    icon.classList.remove("fa-angle-up");
+                    icon.classList.add("fa-angle-down");
+                }
+            });
+        });
+
+        document.querySelectorAll(".wishlist-btn").forEach(btn => {
+            btn.addEventListener("click", () => {
+                btn.classList.toggle("active");
+            });
+        });
+    </script>
+
+    <script>
+        const openBtn = document.getElementById("openModalBtn");
+        const modal = document.getElementById("registerModal");
+        const closeBtn = document.getElementById("closeModalBtn");
+
+        openBtn.addEventListener("click", () => {
+            modal.classList.remove("hidden");
+        });
+
+        closeBtn.addEventListener("click", () => {
+            modal.classList.add("hidden");
+        });
+
+        modal.addEventListener("click", (e) => {
+            if (e.target === modal) {
+                modal.classList.add("hidden");
+            }
+        });
+
+        const signupModal = document.getElementById("signupModal");
+        const closeSignupBtn = document.getElementById("closeSignupBtn");
+        const openSignupLink = document.getElementById("signupmodal");
+        const showLogin = document.getElementById("showLogin");
+
+        openSignupLink.addEventListener("click", () => {
+            modal.classList.add("hidden");
+            signupModal.classList.remove("hidden");
+        });
+
+        closeSignupBtn.addEventListener("click", () => {
+            signupModal.classList.add("hidden");
+        });
+
+        showLogin.addEventListener("click", () => {
+            signupModal.classList.add("hidden");
+            modal.classList.remove("hidden");
+        });
+
+    </script>
+
+    <script>
+        const signupForm = document.getElementById("signupForm");
+        const loginForm = document.getElementById("loginForm")
+        const modalBox = document.getElementById("modalBox");
+        const modalBox1 = document.getElementById("modalBox1");
+        const successMsg = document.getElementById("successMsg");
+        const successMsg1 = document.getElementById("loginMsg");
+
+        signupForm.addEventListener("submit", function (e) {
+            e.preventDefault(); 
+
+            modalBox.classList.add("hidden");
+
+            successMsg.classList.remove("hidden");
+
+            setTimeout(() => {
+            window.location.href = "home.html";
+            }, 2000);
+        });
+
+        loginForm.addEventListener("submit", function (e) {
+            e.preventDefault(); 
+
+            modalBox1.classList.add("hidden");
+
+            successMsg1.classList.remove("hidden");
+
+            setTimeout(() => {
+                window.location.href = "home.html";
+            }, 2000);
+        });
+       
+
+    </script>
+
+
+</body>
+</html>

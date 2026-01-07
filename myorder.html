@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Order - Grocery Website</title>
+    <link rel="stylesheet" href="grocery.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+
+</head>
+<body style="background-color: #FFF7F9;">
+    <header class="title-container">
+        <img src="grocery_images/logo.png" alt="Logo" class="logo">
+
+        <div class="search-box" id="myInput">
+            <input type="text"  id="inputvalue" placeholder="Search product Category">
+            <a href="grocery-section.html"><button><i class="fa fa-search"></i></button></a>
+        </div>
+
+        <div class="user-details">
+            <div class="profile-menu">
+                <img src="grocery_images/profile.png" alt="user" class="user-profile" onclick="toggleMenu()">
+
+                <div class="dropdown" id="dropdownMenu">
+                    <h3>My Accounts</h3>
+                    <a href="personal_information.html">Personal Information</a>
+                    <a href="">My order</a>
+                    <a href="tracking_order.html">Tracking order</a>
+                    <a href="password_manager.html">Password Manager</a>
+                    <a href="logout.html">Logout</a>
+                </div>
+            </div>
+            <a href="wishlist.html" class="icon1">
+                <i class="fa-regular fa-heart"></i>
+            </a>
+            <a href="cart.html" class="icon1">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+            <div class="notification" id="notificationBox">
+                <button class="close-btn1" id="closeNotification">&times;</button>
+                <h3>Order Updates</h3>
+                <ul>
+                    <li>“Your order has been placed successfully! We’ll notify you once it’s out for delivery.”</li>
+                    <li>“Good news! Your groceries are on the way. Track your delivery in real time.”</li>
+                    <li>“Your order has been delivered. Thank you for shopping with us!”</li>
+                </ul>
+            </div>
+
+            <a href="#" class="icon1" id="notificationBell">
+                <i class="fa-regular fa-bell"></i>
+            </a>
+        </div>
+    </header>
+
+    <nav class="menu">
+        <a href="home.html">Home</a>
+        <a href="shopping.html">Shopping</a>
+        <a href="categories.html">Categories</a>
+        <a href="blogs.html">Blogs</a>
+        <a href="contactus.html">Contact us</a>
+        <a href="aboutus.html">About us</a>
+    </nav>
+
+    <main style="margin-bottom: 2rem;">
+        <section class="order-container">
+            <div class="order-items">
+                <p>Order ID</p>
+                <p>#SJKD456FH</p>
+            </div>
+
+            <div class="order-items">
+                <p>Payment Method</p>
+                <p style="text-align: center;">G-PAY</p>
+            </div>
+
+            <div class="order-items">
+                <p>Transaction Id</p>
+                <p>TF59DHJK</p>
+            </div>
+
+            <div class="order-items">
+                <p>Estimate Delivery Date</p>
+                <p>28 June 2025</p>
+            </div>
+
+            <a href="invoice.html">Download Invoice</a>
+        </section>
+
+        <section class="cart-container1">
+            <img src="grocery_images/product15.png" alt="wishlist image" class="wishlist-image" style="border-right: 1px solid black; border-radius: 0; box-shadow: 0;"></td>
+            <p class="wishlist-names">Ashirvaad Attaa</p>
+            <p class="date2">22 August 2025</p>
+            <p class="item-price1 item-price2">$200</p>
+        </section>
+
+        <section class="cart-container1">
+            <img src="grocery_images/product4.png" alt="wishlist image" class="wishlist-image" style="border-right: 1px solid black; border-radius: 0; box-shadow: 0;"></td>
+            <p class="wishlist-names">Banana</p>
+            <p class="date2">22 August 2025</p>
+            <p class="item-price1 item-price2">$14</p>
+        </section>
+
+        <section class="cart-container1">
+            <img src="grocery_images/product16.png" alt="wishlist image" class="wishlist-image" style="border-right: 1px solid black; border-radius: 0; box-shadow: 0;"></td>
+            <p class="wishlist-names">Cabbage</p>
+            <p class="date2">22 August 2025</p>
+            <p class="item-price1 item-price2">$134</p>
+        </section>
+
+        <section class="order-container1">
+            <div class="total-price">
+                <p>Shipping</p>
+                <p>Rs.00.0</p>
+            </div>
+
+            <div class="total-price">
+                <p>Taxes</p>
+                <p>Rs.00.0</p>
+            </div>
+
+            <div class="total-price">
+                <p>Coupon Discount</p>
+                <p><b>$100</b></p>
+            </div>
+
+            <div class="total-price total-price1">
+                <p>Total</p>
+                <p class="item-price1">$248</p>
+            </div>
+        </section>
+        
+        <a href="tracking_order.html" class="track-btn">Track Order</a>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <img src="grocery_images/footer.png" class="footer-image">
+
+            <div class="logo1">
+                <img src="grocery_images/logo.png" alt="Logo" class="logo">
+                <h3>Follow Us On:</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook facebook-icon"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <ul>
+                    <li>Company</li>
+                    <li>About us</li>
+                    <li>Blog</li>
+                    <li>Contact us</li>
+                    <li>Career</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <ul>
+                    <li>Customer Service</li>
+                    <li>My Account</li>
+                    <li>Track your order</li>
+                    <li>Return</li>
+                    <li>FAQ</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <ul>
+                    <li>Our information</li>
+                    <li>Privacy</li>
+                    <li>User terms&Conditions</li>
+                    <li>Return Policy</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <ul>
+                    <li>Contact info</li>
+                    <li>123-456-789</li>
+                    <li>example@gmail.com</li>
+                    <li>72,north street</li>
+                    <li>Mumbai-001</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-container2">
+            <div class="footer-section1">
+                <p class="copyrights">&copy; 2025 My market. All rights reserved.</p>
+                <p class="terms">Terms & Conditions | Privacy Policy</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const input = document.getElementById('myInput');
+        const inp = document.getElementById("inputvalue")
+
+        input.addEventListener('click', function() {
+            inp.value = "Groceries";
+        });
+
+
+        function toggleMenu() {
+            const menu = document.getElementById('dropdownMenu');
+            menu.style.display = menu.style.display === 'block' ? 'none' : 'block';
+        }
+
+        window.addEventListener('click', function(e) {
+            if (!e.target.closest('.profile-menu')) {
+                document.getElementById('dropdownMenu').style.display = 'none';
+            }
+        });
+
+        const notificationBox = document.getElementById('notificationBox');
+        const notificationBell = document.getElementById('notificationBell');
+        const closeNotification = document.getElementById('closeNotification');
+
+        notificationBell.addEventListener('click', (e) => {
+            e.preventDefault();
+            if(notificationBox.style.display === 'block') {
+                notificationBox.style.display = 'none';
+            } else {
+                notificationBox.style.display = 'block';
+            }
+        });
+
+        closeNotification.addEventListener('click', () => {
+            notificationBox.style.display = 'none';
+        });
+
+    </script>
+</body>
+</html>
